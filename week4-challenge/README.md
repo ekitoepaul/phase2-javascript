@@ -122,4 +122,4 @@ The app includes:
 
 ## Screenshot
 
-![Duka Stock Manager screenshot](https://github.com/ekitoepaul/phase2-javascript/tree/main/week4-challenge/Screenshot 2026-11-29 192111.png)
+![alt text](<Screenshot 2026-11-29 215539.png>)
