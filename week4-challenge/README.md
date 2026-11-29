@@ -122,7 +122,11 @@ The app includes:
 
 ## Screenshot
 
-![Duka Stock Manager screenshot](Screenshot 2026-11-29 192111.png)
+![alt text](image.png)
+
+![Duka Stock Manager screenshot](image.png)
+
+
 
 
 
